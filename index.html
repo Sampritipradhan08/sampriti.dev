@@ -19,6 +19,8 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 
+
+
 <body>
 
     <!-- ═════════════════════ ATTRACTIVE PRELOADER ═════════════════════ -->
@@ -339,10 +341,12 @@
                 <span class="tag-pill">Laravel</span>
                 <span class="tag-pill">Bootstrap</span>
               </div>
-              <a href="#" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
+              <a href="https://github.com/Sampritipradhan08/Mayapur_sattvic_store" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
         </article>
+
+
 
         <!-- Project 2 -->
         <article class="recent-project-card reveal-on-scroll">
@@ -359,7 +363,7 @@
                 <span class="tag-pill">MySQL</span>
                 <span class="tag-pill">Bootstrap 5</span>
               </div>
-              <a href="#" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
+              <a href="https://github.com/Sampritipradhan08/SheSafe" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
         </article>
@@ -380,7 +384,7 @@
                 <span class="tag-pill">JavaScript</span>
                 <span class="tag-pill">Bootstrap</span>
               </div>
-              <a href="#" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
+              <a href="https://github.com/Sampritipradhan08/contai-jagannath-dham" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
         </article>
@@ -391,7 +395,7 @@
             <img src="assets/cafe.png" loading="lazy" alt="Cafe Preview" class="preview-img" onerror="this.src='https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80'" />
           </div>
           <div class="project-info-box">
-            <h3 class="card-p-title">Jagannath Dham Cafe</h3>
+            <h3 class="card-p-title">Impress-o Cafe</h3>
             <span class="card-p-meta">Cafeteria &amp; Hospitality Website</span>
             <p class="card-p-desc">Atmospheric hospitality platform featuring culinary showcases, brand assets, and digital table reservations.</p>
             <div class="card-bottom-row">
@@ -400,7 +404,7 @@
                 <span class="tag-pill">MySQL</span>
                 <span class="tag-pill">Bootstrap</span>
               </div>
-              <a href="#" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
+              <a href="https://github.com/Sampritipradhan08/impress-o-cafe" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
         </article>
@@ -420,7 +424,7 @@
                 <span class="tag-pill">MySQL</span>
                 <span class="tag-pill">Tailwind</span>
               </div>
-              <a href="#" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
+              <a href="https://github.com/Sampritipradhan08/Wecare" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
         </article>
@@ -440,7 +444,7 @@
                 <span class="tag-pill">MySQL</span>
                 <span class="tag-pill">Bootstrap</span>
               </div>
-              <a href="#" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
+              <a href="https://github.com/Sampritipradhan08/contaicare" class="round-arrow-btn" aria-label="Open Project"><i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
         </article>
@@ -589,15 +593,55 @@
         </div>
 
         <div class="contact-right-col ">
-          <form class="clean-contact-form" id="contactForm" action="https://formspree.io/f/xnpqldbe" method="POST">
-            <div class="input-duo-row">
-              <input type="text" name="name" class="form-input" placeholder="Your Name" required />
-              <input type="email" name="email" class="form-input" placeholder="Your Email" required />
-            </div>
-            <div class="input-full-row">
-              <textarea name="message" class="form-input form-textarea" rows="4" placeholder="Your message..." required></textarea>
-            </div>
-            <button type="submit" class="btn-submit-gold">
+         <div class="contact-right-col">
+              <form class="clean-contact-form" id="contactForm" action="https://formspree.io/f/xnpqldbe" method="POST">
+    
+               <!-- 1. Live status alert box (Verifying / Sending / Error message ekhane show korbe) -->
+                <div id="formStatusBox" style="display: none; margin-bottom: 14px;"></div>
+
+                    <!-- 2. Hidden Anti-Spam Bot Honeypot (Formspree bot-der theke safe rakhar jonno) -->
+                    <input type="text" name="_gotcha" style="display: none !important;" tabindex="-1" autocomplete="off" />
+
+               <div class="input-duo-row">
+                     <!-- 3. Name input: pattern, minlength ebong maxlength add kora hoyeche jate keu script ba ultapalta name na pathay -->
+                  <input 
+                   type="text" 
+                   name="name" 
+                   class="form-input" 
+                   placeholder="Your Name" 
+                   required 
+                   minlength="2" 
+                   maxlength="50" 
+                   pattern="[A-Za-z\s.'-]+" 
+                   title="Please enter a valid name using letters and spaces only" 
+                  autocomplete="name" 
+                  />
+      
+              <!-- 4. Email input: autocomplete add kora hoyeche -->
+             <input 
+               type="email" 
+               name="email" 
+              class="form-input" 
+              placeholder="Your Email" 
+                required 
+              autocomplete="email" 
+              />
+           </div>
+
+           <div class="input-full-row">
+          <!-- 5. Message textarea: minlength ebong maxlength boshiye empty ba spam text prevent kora hoyeche -->
+          <textarea 
+            name="message" 
+            class="form-input form-textarea" 
+            rows="4" 
+            placeholder="Your message..." 
+            required 
+            minlength="10" 
+            maxlength="2000"
+              ></textarea>
+        </div>
+
+           <button type="submit" class="btn-submit-gold">
               <span>Send Message</span>
               <i class="bi bi-send-fill"></i>
             </button>
