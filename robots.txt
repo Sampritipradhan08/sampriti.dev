@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sampritipradhan08.github.io/sampriti.dev/sitemap.xml
